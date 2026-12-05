@@ -9,3 +9,4 @@ plotly==7.2.0
 pyod==3.6.9
 scikit-learn==1.9.1
 seaborn==0.13.2
+xgboost==3.1.3
