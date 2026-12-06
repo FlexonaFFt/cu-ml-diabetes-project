@@ -1,9 +1,11 @@
 /data/raw/
-venv
-*.db
+/.venv/
+
 .DS_Store
 .idea/
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
-*.db
+
+/optuna_catboost.db*
+/main-research/optuna_catboost.db*
