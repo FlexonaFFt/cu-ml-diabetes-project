@@ -6,3 +6,6 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+/optuna_catboost.db*
+/main-research/optuna_catboost.db*
