@@ -1,8 +1,9 @@
 /data/raw/
-/.venv/
-
+venv
+*.db
 .DS_Store
 .idea/
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+*.db
