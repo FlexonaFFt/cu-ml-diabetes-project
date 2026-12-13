@@ -22,6 +22,7 @@
 
 - `eda_notebooks/` — исследование данных, проверка аномалий и бейзлайн.
 - `main-research/` — признаки, момент прогноза и подбор параметров CatBoost.
+- `interpretation/` — [интерпретация прогноза повторной госпитализации с помощью SHAP и LIME](interpretation/model_interpretation.ipynb).
 - `checkpoints/` — ноутбуки и отчёты второго и третьего чекпоинтов.
 - `the-final-week/` — финальный тест, разбор ошибок и эксперименты последней недели. [Журнал экспериментов](the-final-week/experiment_log.md)
 
