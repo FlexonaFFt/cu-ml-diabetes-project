@@ -5,7 +5,8 @@
 ## Материалы для сдачи
 
 - [Итоговый ноутбук](final_project.ipynb)
-- [Отчёт четвёртого этапа](the-final-week/checkpoint4_report.pdf)
+- [Ноутбук четвёртого чекпоинта](checkpoints/block4.ipynb)
+- [Отчёт четвёртого чекпоинта](checkpoints/docs/raport4.pdf)
 - [Презентация](the-final-week/output/pdf/presentation.pdf)
 - [Полный разбор SHAP и LIME](the-final-week/interpretation/model_interpretation.ipynb)
 
@@ -29,7 +30,7 @@
 
 - `eda_notebooks/` — исследование данных, проверка аномалий и бейзлайн.
 - `main-research/` — признаки, момент прогноза и подбор параметров CatBoost.
-- `checkpoints/` — ноутбуки и отчёты второго и третьего чекпоинтов.
+- `checkpoints/` — ноутбуки и отчёты по этапам 2–4.
 - `the-final-week/` — финальный тест, интерпретация, разбор ошибок, эксперименты и материалы для защиты. [Журнал экспериментов](the-final-week/experiment_log.md)
 
 ## Как воспроизвести результат
